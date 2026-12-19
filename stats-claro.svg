@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Estatísticas do GitHub de Pedro Barreto">
+<style>text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif}</style>
+<text x="25" y="34" font-size="17" font-weight="600" fill="#000000">Estatísticas do GitHub</text>
+<rect x="25" y="57" width="7" height="7" transform="rotate(45 28.5 60.5)" fill="#777777"/>
+<text x="42" y="66" font-size="13" fill="#656D76">Contribuições (12 meses):</text>
+<text x="250" y="66" font-size="13" font-weight="700" fill="#000000" text-anchor="end">118</text>
+<rect x="25" y="82" width="7" height="7" transform="rotate(45 28.5 85.5)" fill="#777777"/>
+<text x="42" y="91" font-size="13" fill="#656D76">Commits (12 meses):</text>
+<text x="250" y="91" font-size="13" font-weight="700" fill="#000000" text-anchor="end">96</text>
+<rect x="25" y="107" width="7" height="7" transform="rotate(45 28.5 110.5)" fill="#777777"/>
+<text x="42" y="116" font-size="13" fill="#656D76">Pull requests (12 meses):</text>
+<text x="250" y="116" font-size="13" font-weight="700" fill="#000000" text-anchor="end">6</text>
+<rect x="25" y="132" width="7" height="7" transform="rotate(45 28.5 135.5)" fill="#777777"/>
+<text x="42" y="141" font-size="13" fill="#656D76">Repositórios públicos:</text>
+<text x="250" y="141" font-size="13" font-weight="700" fill="#000000" text-anchor="end">19</text>
+<rect x="25" y="157" width="7" height="7" transform="rotate(45 28.5 160.5)" fill="#777777"/>
+<text x="42" y="166" font-size="13" fill="#656D76">Estrelas recebidas:</text>
+<text x="250" y="166" font-size="13" font-weight="700" fill="#000000" text-anchor="end">0</text>
+<text x="280" y="66" font-size="13" font-weight="600" fill="#000000">Linguagens</text>
+<rect x="280" y="76" width="190" height="8" rx="4" fill="#E5E5E5"/>
+<clipPath id="c"><rect x="280" y="76" width="190" height="8" rx="4"/></clipPath><g clip-path="url(#c)">
+<rect x="280.00" y="76" width="54.96" height="8" fill="#444444"/>
+<rect x="334.96" y="76" width="50.71" height="8" fill="#777777"/>
+<rect x="385.68" y="76" width="44.39" height="8" fill="#999999"/>
+<rect x="430.07" y="76" width="11.73" height="8" fill="#000000"/>
+<rect x="441.80" y="76" width="11.20" height="8" fill="#BBBBBB"/>
+</g>
+<circle cx="285" cy="104" r="4.5" fill="#444444"/>
+<text x="296" y="108" font-size="12" fill="#656D76">HTML</text>
+<text x="470" y="108" font-size="12" fill="#000000" text-anchor="end">28.9%</text>
+<circle cx="285" cy="123" r="4.5" fill="#777777"/>
+<text x="296" y="127" font-size="12" fill="#656D76">JavaScript</text>
+<text x="470" y="127" font-size="12" fill="#000000" text-anchor="end">26.7%</text>
+<circle cx="285" cy="142" r="4.5" fill="#999999"/>
+<text x="296" y="146" font-size="12" fill="#656D76">TypeScript</text>
+<text x="470" y="146" font-size="12" fill="#000000" text-anchor="end">23.4%</text>
+<circle cx="285" cy="161" r="4.5" fill="#000000"/>
+<text x="296" y="165" font-size="12" fill="#656D76">Python</text>
+<text x="470" y="165" font-size="12" fill="#000000" text-anchor="end">6.2%</text>
+<circle cx="285" cy="180" r="4.5" fill="#BBBBBB"/>
+<text x="296" y="184" font-size="12" fill="#656D76">CSS</text>
+<text x="470" y="184" font-size="12" fill="#000000" text-anchor="end">5.9%</text>
+</svg>
